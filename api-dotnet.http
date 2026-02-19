@@ -1,0 +1,14 @@
+@api_dotnet_HostAddress = http://localhost:5054
+
+GET {{api_dotnet_HostAddress}}/produtos
+Accept: application/json
+
+###
+
+POST {{api_dotnet_HostAddress}}/produtos
+Content-Type: application/json
+
+{
+  "nome": "Produto Teste",
+  "preco": 100
+}
